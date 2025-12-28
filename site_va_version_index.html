@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vā — Pré-lancement</title>
+  <meta name="description" content="Vā — Vanille BIO issue de notre terre familiale. Pré-lancement.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+    :root {
+      --vanille: #F6C23E;
+      --creme: #FFF6E5;
+      --marron: #4A2E1F;
+      --bois: #7A4A2E;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+      background:
+        linear-gradient(180deg, var(--vanille), #f1c84d);
+      color: var(--marron);
+      position: relative;
+      background-image:
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'><g opacity='0.25' fill='%23ffffff'><ellipse cx='300' cy='200' rx='220' ry='60'/><ellipse cx='800' cy='350' rx='260' ry='70'/><ellipse cx='500' cy='600' rx='240' ry='65'/></g></svg>");
+      background-repeat: no-repeat;
+      background-size: 1200px 800px;
+      background-position: center;
+      overflow-x: hidden;
+    }
+
+    /* Taches organiques façon logo */
+    body::marker { content: ""; }
+
+    .taches {
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(74,46,31,0.25) 0 120px, transparent 130px),
+        radial-gradient(circle at 85% 15%, rgba(74,46,31,0.22) 0 100px, transparent 115px),
+        radial-gradient(circle at 10% 80%, rgba(74,46,31,0.2) 0 140px, transparent 155px),
+        radial-gradient(circle at 90% 85%, rgba(74,46,31,0.18) 0 120px, transparent 135px);
+    }
+
+    /* Bordures effet vanille fondue */
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      left: 0;
+      right: 0;
+      height: 140px;
+      background: radial-gradient(circle at 20% 40%, #4A2E1F 0 30px, transparent 31px),
+                  radial-gradient(circle at 50% 60%, #4A2E1F 0 40px, transparent 41px),
+                  radial-gradient(circle at 80% 30%, #4A2E1F 0 35px, transparent 36px),
+                  linear-gradient(#4A2E1F, #4A2E1F);
+      background-repeat: repeat-x;
+      background-size: 300px 140px;
+      z-index: -1;
+    }
+
+    body::before {
+      top: 0;
+      transform: rotate(180deg);
+    }
+
+    body::after {
+      bottom: 0;
+    }
+
+    header {
+      background: linear-gradient(180deg, var(--vanille), #eabf4a);
+      padding: 70px 20px 60px;
+      text-align: center;
+      border-bottom-left-radius: 60px;
+      border-bottom-right-radius: 60px;
+    }
+
+    header h1 { font-size: 56px; margin: 0; letter-spacing: 1px; font-weight: 600; }
+
+    header p { font-size: 17px; max-width: 520px; margin: 14px auto; line-height: 1.5; }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 16px;
+      background: rgba(255,255,255,0.6);
+      border-radius: 30px;
+      font-weight: bold;
+    }
+
+    .cta { margin-top: 25px; }
+
+    .cta input {
+      padding: 14px;
+      border-radius: 30px;
+      border: 1px solid #ccc;
+      min-width: 250px;
+      margin-right: 10px;
+    }
+
+    .cta button {
+      padding: 14px 22px;
+      border-radius: 30px;
+      border: none;
+      background: var(--marron);
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .box {
+      background: #ffffff;
+      border-radius: 30px;
+      padding: 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      border: 1px solid rgba(74,46,31,0.1);
+    }
+
+    h2 { margin-top: 0; font-weight: 400; font-size: 28px; }
+
+    .values {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .value {
+      background: var(--creme);
+      padding: 18px;
+      border-radius: 20px;
+      text-align: center;
+      font-style: italic;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Vā</h1>
+  <p>Tout commence par une terre, une famille et un temps long.<br>
+     Une vanille cultivée avec patience, pensée pour être partagée.</p>
+  <span class="badge">Pré-lancement — ouverture prochaine</span>
+
+  <div class="cta">
+    <input type="email" placeholder="Votre email">
+    <button>Être informé(e)</button>
+  </div>
+</header>
+
+<section>
+  <div class="box">
+    <h2>L’origine</h2>
+    <p><strong>Vā</strong> est née de mon parcours de <strong>jeune entrepreneuse malgache</strong>, profondément attachée à sa terre et à ceux qui la cultivent.</p>
+    <p>En voyant la vanille malgache se vendre en France à des prix excessifs, souvent transformée, séchée à l’extrême ou dénaturée, alors même que sa valeur chute à Madagascar, une évidence s’est imposée.</p>
+    <p>Vā est une réponse à ce déséquilibre : redonner du sens, de la justesse et de la dignité à un produit d’exception.</p>
+  </div>
+
+  <div class="box">
+    <h2>La démarche</h2>
+    <p>Produire moins, mais mieux.</p>
+    <p>Nous privilégions la qualité, l’origine et le respect du travail familial avant toute logique de volume.</p>
+    <p><strong>Les quantités sont limitées</strong>, afin de rester fidèles à cette approche.</p>
+  </div>
+
+  <div class="box">
+    <h2>Nos engagements</h2>
+    <div class="values">
+      <div class="value">Vanille authentique, non transformée inutilement</div>
+      <div class="value">Prix justes et accessibles, pour professionnels et particuliers</div>
+      <div class="value">Lien direct avec l’origine, sans spéculation</div>
+      <div class="value">Valorisation du travail à Madagascar</div>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2>Pré-lancement</h2>
+    <p>Laissez votre contact pour être informé en priorité.</p>
+    <div class="cta">
+      <input type="email" placeholder="Votre email">
+      <button>M’informer</button>
+    </div>
+  </div>
+  </div>
+</section>
+
+<footer>
+  <p>Merci de soutenir une aventure indépendante et familiale.</p>
+  <p><strong>Veloma !</strong></p>
+</footer>
+
+</body>
+</html>
